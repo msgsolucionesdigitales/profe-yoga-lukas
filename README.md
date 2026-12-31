@@ -6,7 +6,7 @@ Sitio web de Nava Yoga Shala, Escuela de Yoga Contemporáneo. HTML y CSS, sin de
 |---|---|
 | `index.html` | Inicio |
 | `profesorado-yoga.html` | Profesorado de Yoga Contemporáneo |
-| `profesorado-meditacion.html` | Profesorado de Meditación |
+| `profesorado-infancias.html` | Profesorado de Yoga y Meditación para las Infancias |
 | `formacion-formadores.html` | Formación de Formadores Nava |
 | `laminas.html` | Láminas de secuencias posturales |
 | `img/` | Imágenes |
@@ -15,4 +15,4 @@ Sitio web de Nava Yoga Shala, Escuela de Yoga Contemporáneo. HTML y CSS, sin de
 
 Los textos con fondo amarillo que dicen **Ejemplo**, **Falta** o **Acá va una reseña real** son datos de muestra. Hay que reemplazarlos por la información definitiva.
 
-El formulario de contacto no guarda datos: arma el mensaje y abre WhatsApp.
+El formulario pide todos los campos y no guarda datos: arma el mensaje y abre WhatsApp.
