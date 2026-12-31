@@ -14,6 +14,12 @@ html{scroll-behavior:smooth}
 summary::-webkit-details-marker{display:none}
 details[open]>summary .pl{transform:rotate(45deg)}
 a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #B98A1E;outline-offset:3px}
+.lm{display:flex}
+.lm[hidden]{display:none}
+.fl{background:#FFFFFF;color:#2A1247}
+.fl[aria-pressed=true]{background:#4A2080;color:#FFFFFF}
+button:focus-visible{outline:3px solid #B98A1E;outline-offset:3px}
+dialog::backdrop{background:rgba(18,4,28,.78)}
 .b:hover{filter:brightness(1.12)}
 .top[hidden]{display:none}
 .wa:hover{transform:scale(1.06)}
@@ -170,7 +176,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,t
 <div style="max-width: 1240px; margin: 0 auto; padding: 56px clamp(20px, 3vw, 32px); display: flex; flex-direction: column; gap: 34px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px 48px; align-items: center"><figure style="margin: 0"><img src="img/retiro-2019.jpg" alt="Grupo de participantes del primer retiro, al aire libre frente a las sierras" style="width: 100%; height: auto; border-radius: 20px; display: block"><figcaption style="margin-top: 10px; font-size: 15px; color: #43305F">Primer retiro, 2019. Balcozna, Catamarca.</figcaption></figure><div style="display: flex; flex-direction: column; gap: 22px"><div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
 <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; color: #2A1247; text-wrap: balance">Una comunidad que se encuentra</h2><p style="margin: 0; font-size: 18px; color: #43305F; text-wrap: pretty">Clases, talleres, encuentros y retiros para compartir el camino con otras personas.</p>
-</div><div style="display: flex; gap: 10px"><img src="img/lamina-02.jpg" alt="Lámina de secuencia postural: cuádriceps" style="width: calc((100% - 20px) / 3); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"><img src="img/lamina-09.jpg" alt="Lámina de secuencia postural: cuadrado lumbar" style="width: calc((100% - 20px) / 3); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"><img src="img/lamina-12.jpg" alt="Lámina de secuencia postural: pectoral mayor y menor" style="width: calc((100% - 20px) / 3); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"></div><div><a href="laminas.html" style="color: #6B3FA0; font-weight: 700; display: inline-flex; align-items: center; min-height: 44px">Ver las 17 láminas de secuencias posturales</a></div></div></div>
+</div><div style="display: flex; gap: 10px"><img src="img/lamina-02.jpg" alt="Lámina de secuencia postural: cuádriceps" style="width: calc((100% - 20px) / 3); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"><img src="img/lamina-09.jpg" alt="Lámina de secuencia postural: cuadrado lumbar" style="width: calc((100% - 20px) / 3); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"><img src="img/lamina-12.jpg" alt="Lámina de secuencia postural: pectoral mayor y menor" style="width: calc((100% - 20px) / 3); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"></div><div><a href="laminas.html" style="color: #6B3FA0; font-weight: 700; display: inline-flex; align-items: center; min-height: 44px">Ver la galería de láminas</a></div></div></div>
 </div>
 </section>
 <section id="testimonios" style="background: #FBF6EF; color: #2A1247">
