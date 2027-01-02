@@ -10,7 +10,7 @@
 <style>
 body{margin:0}
 a{color:#4A2080}a:hover{color:#6B3FA0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-anchor:none}
 summary::-webkit-details-marker{display:none}
 details[open]>summary .pl{transform:rotate(45deg)}
 a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #B98A1E;outline-offset:3px}
@@ -32,7 +32,7 @@ dialog::backdrop{background:rgba(18,4,28,.78)}
 </style>
 </head>
 <body>
-<div style="font-family: 'Nunito Sans', system-ui, sans-serif; color: #2A1247; background: #FBF6EF; font-size: 17px; line-height: 1.5; --accent: #E3BC6A">
+<div id="pagina" style="font-family: 'Nunito Sans', system-ui, sans-serif; color: #2A1247; background: #FBF6EF; font-size: 17px; line-height: 1.5; --accent: #E3BC6A">
 <header id="arriba" style="background: #F1E9FB">
 <div style="max-width: 1240px; margin: 0 auto; padding: 14px clamp(20px, 3vw, 32px); display: flex; align-items: center; justify-content: space-between; gap: 20px">
 <a href="#inicio" style="display: flex; align-items: center; gap: 10px; color: #2A1247; text-decoration: none"><img src="img/logo.webp" alt="" width="52" height="52" style="width: 52px; height: 52px"><span style="font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 23px; line-height: 1.1">Nava Yoga Shala</span></a>
@@ -207,7 +207,7 @@ dialog::backdrop{background:rgba(18,4,28,.78)}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px 64px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
 <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; color: #2A1247; text-wrap: balance">Escribinos y empezá tu camino en Nava</h2><p style="margin: 0; font-size: 18px; color: #43305F; text-wrap: pretty">Completá el formulario y te respondemos por WhatsApp.</p>
-</div><div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start"><a href="https://www.instagram.com/nava.yoga.shala/" target="_blank" rel="noopener" style="color: #2A1247; text-decoration: none; display: inline-flex; align-items: center; gap: 14px; min-height: 52px; font-size: 18px"><span style="width: 48px; height: 48px; border-radius: 50%; background: #4A2080; display: inline-flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></span><span>Instagram<br><strong>@nava.yoga.shala</strong></span></a><a href="https://www.facebook.com/profile.php?id=61570684766761" target="_blank" rel="noopener" style="color: #2A1247; text-decoration: none; display: inline-flex; align-items: center; gap: 14px; min-height: 52px; font-size: 18px"><span style="width: 48px; height: 48px; border-radius: 50%; background: #4A2080; display: inline-flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M14 21v-8h3l.5-3.500H14V7.500c0-1.200.6-2 2-2h1.500V2.500C13 2 10.500 4 10.500 7.200v2.300H7.500V13h3v8"/></svg></span><span>Facebook<br><strong>Nava Yoga Shala</strong></span></a></div></div>
+</div></div>
 <form id="formulario" novalidate style="background: #FFFFFF; border-radius: 20px; padding: clamp(22px, 3vw, 34px); display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-size: 15px; color: #43305F">Todos los campos son obligatorios.</p>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="f-nombre" style="font-weight: 700">Nombre y apellido <span aria-hidden="true" style="color: #B3261E">*</span></label><input id="f-nombre" type="text" autocomplete="name" required placeholder="Ejemplo: Ana Pérez" aria-describedby="e-nombre" style="width: 100%; box-sizing: border-box; min-height: 50px; padding: 12px 14px; border: 1.5px solid #8C74B8; border-radius: 12px; background: #FFFFFF; color: #2A1247; font: inherit; font-size: 17px"><p id="e-nombre" role="alert" style="margin: 0; font-size: 15px; font-weight: 600; color: #B3261E"></p></div>
@@ -226,8 +226,8 @@ dialog::backdrop{background:rgba(18,4,28,.78)}
 <div class="ftop" style="display: flex; align-items: flex-start"><a href="#arriba" style="color: #FBF6EF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 10px 22px; border: 1.5px solid #8C74B8; border-radius: 999px; font-weight: 700"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 20V5M5.500 11.500 12 5l6.500 6.500"/></svg>Volver arriba</a></div>
 </div>
 <div class="cred" style="max-width: 1240px; margin: 0 auto; padding: 24px clamp(20px, 3vw, 32px) 32px; border-top: 1px solid #4A2F78; font-size: 13px; line-height: 1.6; color: #C9B9E6">
-<span>© Nava Yoga Shala® · Marca registrada · Escuela de Yoga Contemporáneo ·&nbsp;</span>
-<span style="display: inline-block">Hecho por: <a href="https://www.msgsolucionesdigitales.com.ar" target="_blank" rel="noopener" style="color: #E4DAF3; text-decoration: none">www.msgsolucionesdigitales.com.ar</a></span>
+<span style="font-weight: 700">© Nava Yoga Shala® · Escuela de Yoga Contemporáneo ·&nbsp;</span>
+<span style="display: inline-block"><strong>Hecho por:</strong> <a href="https://www.msgsolucionesdigitales.com.ar" target="_blank" rel="noopener" style="color: #E4DAF3; text-decoration: none">www.msgsolucionesdigitales.com.ar</a></span>
 </div>
 </footer>
 <a class="wa" href="https://wa.me/5493546526877?text=Hola%2C%20te%20escribo%20desde%20la%20p%C3%A1gina%20web%20de%20Nava%20Yoga%20Shala%20y%20quiero%20consultar%20por%3A%20" target="_blank" rel="noopener" aria-label="Escribir a Nava Yoga Shala por WhatsApp" style="position: fixed; right: 28px; bottom: 22px; z-index: 20; width: 64px; height: 64px; border-radius: 50%; box-shadow: 0 6px 18px rgba(18,4,28,.35)"><img src="img/whatsapp.webp" alt="" style="width: 100%; height: 100%; display: block; border-radius: 50%"></a>
@@ -235,6 +235,15 @@ dialog::backdrop{background:rgba(18,4,28,.78)}
 </div>
 <script>
 (function(){
+document.getElementById('pagina').addEventListener('click',function(e){
+var t=e.target,ab=[].filter.call(document.querySelectorAll('details[open]:not([data-fijo])'),function(d){return !d.contains(t);});
+if(!ab.length)return;
+var y=t.getBoundingClientRect().top;
+ab.forEach(function(d){d.open=false;});
+if(t.closest('a[href^="#"]'))return;
+var dif=t.getBoundingClientRect().top-y;
+if(dif)window.scrollBy({top:dif,behavior:'instant'});
+});
 var top=document.querySelector('.top');
 function ver(){top.hidden=window.scrollY<600;}
 addEventListener('scroll',ver,{passive:true});ver();
